@@ -15,6 +15,10 @@ stages:
       hash: md5
       md5: 5bb9ba916e80984e39d9a37e8b7d9a6c
       size: 822095
+      cloud:
+        my_storage:
+          etag: 5bb9ba916e80984e39d9a37e8b7d9a6c
+          version_id: 0006630ED2DB4312
   fit_model:
     cmd: python scripts/fit.py
     deps:
@@ -37,6 +41,10 @@ stages:
       hash: md5
       md5: 4c4a46ac20e3c8f74477aabb0481ebcc
       size: 1098069
+      cloud:
+        my_storage:
+          etag: 4c4a46ac20e3c8f74477aabb0481ebcc
+          version_id: 0006630ED2DA3E63
   evaluate_model:
     cmd: python scripts/evaluate.py
     deps:
@@ -66,3 +74,7 @@ stages:
       hash: md5
       md5: 8d36c9f2103cc71171abe4ea11afd191
       size: 80
+      cloud:
+        my_storage:
+          etag: 8d36c9f2103cc71171abe4ea11afd191
+          version_id: 0006630ED2DB013B
