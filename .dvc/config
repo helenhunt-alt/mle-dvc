@@ -1,0 +1,6 @@
+[core]
+    remote = my_storage
+['remote "my_storage"']
+    url = s3://mle-20261219-fe4769c1ddc4
+    endpointurl = https://hb.ru-msk.vkcloud-storage.ru
+    version_aware = true
